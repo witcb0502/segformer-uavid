@@ -118,3 +118,31 @@ mmseg/.mim
 
 # Pytorch
 *.pth
+
+# UAVid dataset / local datasets
+data/
+uavid/
+UAVid/
+
+# experiment outputs
+work_dirs/
+checkpoints/
+predictions/
+outputs/
+result*.png
+
+# model weights / exported models
+*.pth
+*.pt
+*.tar
+*.onnx
+*.engine
+
+# tensorboard / logs
+events.out.tfevents.*
+*.log
+*.json
+
+# numpy results
+*.npy
+*.npz
